@@ -1,5 +1,27 @@
 # Cambios · Changelog
 
+## 2.0.0 (2026-12-05)
+
+La aventura, rehecha desde el diseño con la skill de diseño de aventuras MR. Mismo escenario, misma estación y mismas reglas; otra historia. · The adventure, rebuilt from the design up. Same setting, same station and same rules; a different story.
+
+**Castellano**
+- **Una nueva decisión final.** Lía Salcedo murió en el sellado y el Coro la rehízo; Rafi la esconde en la cocina y le celebró el cumpleaños. La partida acaba en esa cocina con cinco salidas (entregarla, llevársela, matar el nido, denunciar, irse sin nada), cada una con su precio dicho antes y por quien lo cobra. Lía tiene la última palabra.
+- **Ciria Moll**, la ejecutiva de NÓXUM que firmó ORFEO, está en la cama 3 de la enfermería con el canal corporativo en la mano: ofrece, cuenta deudas y exige.
+- **Dos sesiones** de unas tres horas, cada una con un personaje en el centro.
+- **Hojas en prosa** para los seis pregenerados (vínculo, secreto y la decisión que les espera), también en la biografía del actor.
+- **Tres documentos nuevos** (13 en total): el cuadrante de raciones de la cocina, la oferta de Moll a la Dra. Ishikawa y el registro de sellado del −8.
+- **Lía y Moll** como actores con retrato, token y figura de cuerpo entero; la segunda copia latente se sortea entre cuatro residentes.
+- Probada con una lectura en frío y una mesa simulada; sus arreglos van en esta versión.
+
+**English**
+- **A new final choice.** Lía Salcedo died in the sealing and the Choir rebuilt her; Rafi hides her in the kitchen and threw her a birthday party. The game ends in that kitchen with five exits (hand her over, take her with you, kill the nest, report it, leave with nothing), each with its price stated beforehand by whoever collects it. Lía has the last word.
+- **Ciria Moll**, the NOXUM executive who signed ORFEO, lies in bed 3 of the infirmary with the corporate channel in hand: she offers, she counts debts, she demands.
+- **Two sessions** of about three hours, each with one character at its center.
+- **Prose sheets** for all six pregens (bond, secret and the choice waiting for them), also in each actor's biography.
+- **Three new handouts** (13 in total): the kitchen ration chart, Moll's offer to Dr. Ishikawa and the sealing log from day −8.
+- **Lía and Moll** as actors with portrait, token and full-body figure; the second latent copy is drawn among four residents.
+- Tested with a cold read and a simulated table; their fixes are in this version.
+
 ## 1.2.0 (2026-10-30)
 
 **Castellano**

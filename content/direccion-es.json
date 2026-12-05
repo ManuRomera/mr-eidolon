@@ -2,7 +2,7 @@
  "schema": 1,
  "id": "mr-eidolon",
  "title": "MR- EIDOLON: Nadie recuerda morir",
- "version": "1.2.0",
+ "version": "2.0.0",
  "author": "Manu Romera",
  "license": "CC BY-NC-SA 4.0",
  "settings": {
@@ -644,7 +644,7 @@
     ]
    },
    "order": 15,
-   "name": "04 · Comedor",
+   "name": "04 · Comedor y cocina",
    "reading": {
     "uuid": "JournalEntry.8JIvJuSB8cbNncpW.JournalEntryPage.rI1TOOFBB7p9E2Wa"
    },
@@ -688,6 +688,16 @@
        "mr-eidolon",
        "slug",
        "rafi"
+      ]
+     },
+     "label": ""
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-eidolon",
+       "slug",
+       "lia"
       ]
      },
      "label": ""
@@ -767,6 +777,16 @@
        "mr-eidolon",
        "slug",
        "mara"
+      ]
+     },
+     "label": ""
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-eidolon",
+       "slug",
+       "moll"
       ]
      },
      "label": ""

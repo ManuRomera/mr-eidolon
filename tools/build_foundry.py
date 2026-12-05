@@ -74,12 +74,12 @@ L = {
   "botones": {"ver": "Ver la escena", "mostrar": "Mostrar a todos", "volver": "Volver a la cubierta {d}"},
   "sup": {"donde": "Dónde está", "voz": "Cómo habla", "relaciones": "Relaciones", "pistas": "Lo que puede aportar", "copia": "Si es una copia", "parche": "Parche"},
   "rango": {10: "Trained", 15: "Expert", 20: "Master"},
-  "irA": "Ir a la cubierta {d}", "tabla_copia": "Primera copia latente", "tabla_copia_txt": "Sortéala antes de jugar y anótala en el Registro de Ausencias.",
+  "irA": "Ir a la cubierta {d}", "tabla_copia": "Segunda copia latente", "tabla_copia_txt": "Sortéala antes de jugar y anótala en el Registro de Ausencias.",
   "sorteo": "Sorteo de sustitución", "pistola": "Pistola de servicio", "filamento": "Filamento", "membrana": "Presión de membrana",
   "musica": "EIDOLON · Música", "efectos": "EIDOLON · Efectos (Guardián)",
   "esc": {"portada": "EIDOLON", "vesperina": "Vesperina (V-17)", "cuarentena": "02 · Vestíbulo de cuarentena", "laboratorio": "10 · Analítica HERMES",
           "nido": "09 · Nido Cero", "morgue": "12 · Morgue", "reactor": "14 · Reactor", "hangar": "16 · Hangar Barquero", "pasillo": "15-B · Conductos"},
-  "desc": "<p><b>EIDOLON</b> — aventura de horror científico para Mothership 1e (3–6 jugadores, una sesión de 2 h). Dosier del Guardián completo, 10 documentos de mesa, 6 pregenerados, 8 supervivientes, planos con muros y puertas, y escenas de imagen con música y efectos para MR- Dirección.</p>",
+  "desc": "<p><b>EIDOLON</b> — aventura de horror científico para Mothership 1e (3–6 jugadores, dos sesiones de unas 3 h). Dosier del Guardián completo, 13 documentos de mesa, 6 pregenerados, 10 personas de la estación, planos con muros y puertas, y escenas de imagen con música y efectos para MR- Dirección.</p>",
  },
  "en": {
   "titulo": "MR- EIDOLON: No One Remembers Dying", "lema": "No One Remembers Dying",
@@ -94,12 +94,12 @@ L = {
   "botones": {"ver": "View the scene", "mostrar": "Show to everyone", "volver": "Back to Deck {d}"},
   "sup": {"donde": "Where to find them", "voz": "How they talk", "relaciones": "Relationships", "pistas": "What they can offer", "copia": "If they are a copy", "parche": "Patch"},
   "rango": {10: "Trained", 15: "Expert", 20: "Master"},
-  "irA": "Go to Deck {d}", "tabla_copia": "First Latent Copy", "tabla_copia_txt": "Roll before play and note the result in the Absence Log.",
+  "irA": "Go to Deck {d}", "tabla_copia": "Second Latent Copy", "tabla_copia_txt": "Roll before play and note the result in the Absence Log.",
   "sorteo": "Replacement Draw", "pistola": "Service pistol", "filamento": "Filament", "membrana": "Membrane pressure",
   "musica": "EIDOLON · Music", "efectos": "EIDOLON · Effects (Warden)",
   "esc": {"portada": "EIDOLON", "vesperina": "Vesperine (V-17)", "cuarentena": "02 · Quarantine Vestibule", "laboratorio": "10 · HERMES Analytics",
           "nido": "09 · Nest Zero", "morgue": "12 · Morgue", "reactor": "14 · Reactor", "hangar": "16 · Ferryman Hangar", "pasillo": "15-B · Ducts"},
-  "desc": "<p><b>EIDOLON</b> — a science-horror adventure for Mothership 1e (3–6 players, one 2-hour session). Full Warden’s Dossier, 10 table handouts, 6 pregenerated characters, 8 survivors, deck plans with walls and doors, and image scenes with music and effects for MR- Dirección.</p>",
+  "desc": "<p><b>EIDOLON</b> — a science-horror adventure for Mothership 1e (3–6 players, two sessions of about 3 hours). Full Warden’s Dossier, 13 table handouts, 6 pregenerated characters, 10 station residents, deck plans with walls and doors, and image scenes with music and effects for MR- Dirección.</p>",
  },
 }
 
@@ -132,8 +132,8 @@ IMAGENES = {"portada": ("i_portada", "lectura:0", "estacion", ["radio"], [], "di
             "s01": (None, "sala:01", "cumpleanos", ["radio", "casco"], [], "dim"),
             "s02": ("i_cuarentena", "lectura:1", "turno", ["ventilacion", "respiraciones"], ["dalia"], "light"),
             "s03": (None, "sala:03", "dormitorios", ["ventilacion", "goteo"], [], "dim"),
-            "s04": (None, "sala:04", "cumpleanos", ["zumbido", "radio"], ["rafi"], "dim"),
-            "s05": (None, "sala:05", "enfermeria", ["zumbido", "respiraciones"], ["mara"], "light"),
+            "s04": (None, "sala:04", "cumpleanos", ["zumbido", "radio"], ["rafi", "lia"], "dim"),
+            "s05": (None, "sala:05", "enfermeria", ["zumbido", "respiraciones"], ["mara", "moll"], "light"),
             "s06": (None, "sala:06", "control", ["terminal", "ventilacion"], [], "dim"),
             "s07": (None, "sala:07", "senal", ["radio", "terminal"], ["noemi"], "dim"),
             "s08": (None, "sala:08", "carga", ["zumbido", "raspado"], ["edda"], "dim"),
@@ -173,8 +173,8 @@ MAPA_MUSICA = {"A": ("estacion", ["ventilacion", "zumbido"]), "B": ("conductos",
 ENTREGA = {"01": "portada", "02": "s08", "03": "portada", "04": "s10", "05": "s10", "06": "s02", "07": "s07", "08": "s12", "09": "s13", "10": "s10"}
 
 # Supervivientes (su mecánica y biografía están en texto/<idioma>/supervivientes.json)
-PNJ = ("mara", "ivo", "noemi", "simon", "edda", "dalia", "rafi", "yara")
-ELEGIBLES = ("mara", "ivo", "noemi", "simon", "edda")
+PNJ = ("lia", "moll", "mara", "ivo", "noemi", "simon", "edda", "dalia", "rafi", "yara")
+ELEGIBLES = ("mara", "noemi", "simon", "edda")
 DISP = {"dalia": 0}
 CAJA_ESCENA = {"A": (40, 380, 3270, 2120), "B": (300, 640, 3200, 2070)}
 GRID = 52           # 2 unidades de plano
@@ -538,7 +538,7 @@ class Aventura:
             trasto = p["creditos"].split(M["pref_trasto"])[1].strip()
             parche = p["parche"].replace(M["pref_parche"], "").strip()
             bio = (f'<div class="mr-eidolon-j"><p><b>{b["rol"]}:</b> {esc(p["rol"])} · <b>{b["edad"]}:</b> {esc(p["edad"])}</p>'
-                   f'<p><b>{b["trasto"]}:</b> {esc(trasto)}<br><b>{b["parche"]}:</b> “{esc(parche)}”</p>'
+                   f'<p><b>{b["trasto"]}:</b> {esc(trasto)}<br><b>{b["parche"]}:</b> “{esc(parche)}”</p>{md(p.get("hoja", ""))}'
                    f'<div class="confidencial"><h4>{b["conf"]}</h4><p><b>{b["vinculo"]}.</b> {esc(p["vinculo"])}</p>'
                    f'<p><b>{b["secreto"]}.</b> {esc(p["secreto"])}</p><p><b>{b["decision"]}.</b> {esc(p["decision"])}</p></div></div>')
             hp = int(p["salud"].split("/")[1]); hits = int(p["heridas"].split("/")[1])
@@ -712,7 +712,7 @@ class Aventura:
                     filas.append((int(c[0]), c[1]))
                 self.tables.append(self.tabla(f"tabla-{len(self.tables)}", re.sub(r"\s*\(1d6\)", "", titulo), "1d6", filas, fol))
         eleg = {l[5:].split("|")[0].strip(): l.split("|")[1].strip() for l in texto if l.startswith("@pnj ")}
-        self.tables.append(self.tabla("primera-copia", self.T["tabla_copia"], "1d5", [(n, eleg[p]) for n, p in enumerate(ELEGIBLES, 1)], fol, self.T["tabla_copia_txt"]))
+        self.tables.append(self.tabla("primera-copia", self.T["tabla_copia"], "1d4", [(n, eleg[p]) for n, p in enumerate(ELEGIBLES, 1)], fol, self.T["tabla_copia_txt"]))
 
     def macros_(self):
         fol = self.folder("Macro", "macros", 100)

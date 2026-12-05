@@ -33,27 +33,28 @@
   <a href="#requisitos"><b>🧩 Requisitos</b></a> &nbsp;·&nbsp; <a href="#instalar"><b>⚡ Instalar</b></a>
 </p>
 
-<p align="center"><b>Horror científico · investigación · paranoia · Mothership 1e · Foundry VTT v13</b><br><sub>3–6 jugadores · una sesión de 2 horas</sub></p>
+<p align="center"><b>Horror científico · investigación · paranoia · Mothership 1e · Foundry VTT v13</b><br><sub>3–6 jugadores · dos sesiones de unas 3 horas</sub></p>
 
 ### La aventura
 
-La tripulación de la *Viuda* acepta un contrato de laboratorio en la estación **LIMEN-9**: repetir cuatro ensayos sobre la **Vesperina**, un material que se repara solo, y volver con una muestra sellada de 200 g. Paso a paso, los resultados llevan de un material extraordinario al organismo que lo segrega, a unas copias humanas que no saben que lo son y a una corporación que lo sabía desde el principio.
+La tripulación de la *Viuda* acepta un contrato de laboratorio en la estación **LIMEN-9**: repetir cuatro ensayos sobre la **Vesperina**, un material que se repara solo, y volver con una muestra sellada de 200 g. Paso a paso, los resultados llevan de un material extraordinario al organismo que lo segrega, a una ejecutiva enferma en la cama 3 y a una mujer escondida en la cocina que celebró su cumpleaños dos días después de morir.
 
 - **Paranoia con reglas, no con caprichos.** El **Registro de Ausencias** decide quién puede ser una copia: exposición (Huella 0–3), tiempo, testigos y un sorteo a ciegas. Una sustitución exige cuatro condiciones a la vez y siempre deja una prueba física.
 - **Ciencia de verdad.** Cuatro hipótesis, cuatro ensayos HERMES, cuatro niveles de evidencia y tres relojes que solo avanzan por causas descritas. Cada conclusión importante tiene tres caminos de entrada.
-- **Ningún final impuesto.** Cuatro salidas legítimas y cuatro finales abiertos; ninguno depende de que el Guardián lo permita.
+- **Una decisión sin respuesta correcta.** La partida acaba en una cocina, con una tarta y una firma: entregarla, llevársela, matar el nido, denunciar o irse sin nada. Cada salida tiene su precio, dicho antes de elegir y en boca de quien lo cobra.
+- **Un personaje en el centro de cada sesión.** Cada pregenerado trae una hoja en prosa y algo que solo a él le cuesta: la primera sesión aprieta al escolta; la segunda, a la exobióloga y a la capitana.
 
 ### Qué trae el módulo
 
 | | |
 |---|---|
-| 📖 **Dosier del Guardián** | El libro entero como diarios: 14 capítulos, 17 salas, los ocho supervivientes, los bloques gráficos del PDF (cronología, ensayos, relojes, salidas), la **Pantalla del Guardián** revisada con la Guía de supervivencia 1.2 y un **Registro de Ausencias** editable. |
+| 📖 **Dosier del Guardián** | El libro entero como diarios: 14 capítulos, 17 salas, las diez personas de la estación, los bloques gráficos del PDF (cronología, ensayos, relojes, salidas), la **Pantalla del Guardián** revisada con la Guía de supervivencia 1.2 y un **Registro de Ausencias** editable. |
 | 🗺️ **Planos de las cubiertas** | Dos cubiertas compuestas con plantas cenitales de cada sala, con **muros, puertas y puertas de carga selladas**, notas de sala enlazadas a su página y escalera y trampillas que **llevan los tokens de una cubierta a otra**. Versiones rotuladas de tripulación y del Guardián como imágenes de diario. |
 | 🎬 **Escenas de imagen** | **Una escena 16:9 por sala** (las 17, más la portada y la *Vesperina*), vacías de personas para que las **figuras de cuerpo entero** de PJ y supervivientes se coloquen a escala sobre el suelo. Cada una con su lectura, música, efectos, reparto y documentos en **MR- Dirección**, y desde el plano: pulsa una sala → «Ver la escena» o «Mostrar a todos». |
 | 🧬 **Registro de Ausencias** | Anota la Huella de cada persona, marca las copias y haz el **sorteo imparcial de sustitución** (una papeleta con Huella 2, dos con Huella 3, máximo tres copias), que llega en privado al Guardián. |
-| 🧑‍🚀 **Actores** | 6 pregenerados con características, habilidades, equipo, respuesta al trauma y su vínculo y secreto confidenciales; **8 supervivientes con ficha completa** (clase, salvaciones, habilidades, armas y armadura, trauma, cómo hablan, qué saben, cómo se comportan si son copia y su parche) y 2 amenazas. Todos con retrato, token redondo y figura de cuerpo entero. |
-| 📄 **10 documentos de mesa** | Los papeles de NÓXUM como imagen y con su texto. |
-| 🎲 **Tablas y macros** | Pulsos de eventos, Incidentes, Primera copia latente; macros para el sorteo y el Registro. |
+| 🧑‍🚀 **Actores** | 6 pregenerados con características, habilidades, equipo, respuesta al trauma y su vínculo y secreto confidenciales; **10 personas de la estación con ficha completa** (clase, salvaciones, habilidades, armas y armadura, trauma, cómo hablan, qué saben, cómo se comportan si son copia y su parche) y 2 amenazas. Todos con retrato, token redondo y figura de cuerpo entero. |
+| 📄 **13 documentos de mesa** | Los papeles de NÓXUM como imagen y con su texto. |
+| 🎲 **Tablas y macros** | Pulsos de eventos, Incidentes, Segunda copia latente; macros para el sorteo y el Registro. |
 | 🎧 **Banda sonora** | 20 pistas (una propia por ubicación, incluido el «Cumpleaños feliz» de la caja de música) y 15 efectos originales (síntesis de la casa, misma licencia), con motivos de tensión, horror, huida, exploración y epílogo. |
 
 <p align="center">
@@ -67,8 +68,8 @@ La tripulación de la *Viuda* acepta un contrato de laboratorio en la estación 
 
 | | |
 |---|---|
-| Dosier del Guardián (A4, 26 págs.) | [EIDOLON-ES-Dosier-del-Guardian.pdf](https://github.com/ManuRomera/mr-eidolon/releases/latest/download/EIDOLON-ES-Dosier-del-Guardian.pdf) |
-| Pregenerados (anverso y dorso) + 10 documentos | [EIDOLON-ES-Fichas-y-documentos.pdf](https://github.com/ManuRomera/mr-eidolon/releases/latest/download/EIDOLON-ES-Fichas-y-documentos.pdf) |
+| Dosier del Guardián (A4, 32 págs.) | [EIDOLON-ES-Dosier-del-Guardian.pdf](https://github.com/ManuRomera/mr-eidolon/releases/latest/download/EIDOLON-ES-Dosier-del-Guardian.pdf) |
+| Pregenerados (anverso y dorso) + 13 documentos | [EIDOLON-ES-Fichas-y-documentos.pdf](https://github.com/ManuRomera/mr-eidolon/releases/latest/download/EIDOLON-ES-Fichas-y-documentos.pdf) |
 | Planos A3 (tripulación + Guardián) | [EIDOLON-ES-Planos-A3.pdf](https://github.com/ManuRomera/mr-eidolon/releases/latest/download/EIDOLON-ES-Planos-A3.pdf) |
 
 ### Requisitos
@@ -109,27 +110,28 @@ La tripulación de la *Viuda* acepta un contrato de laboratorio en la estación 
   <a href="#requirements"><b>🧩 Requirements</b></a> &nbsp;·&nbsp; <a href="#install"><b>⚡ Install</b></a>
 </p>
 
-<p align="center"><b>Science horror · investigation · paranoia · Mothership 1e · Foundry VTT v13</b><br><sub>3–6 players · one 2-hour session</sub></p>
+<p align="center"><b>Science horror · investigation · paranoia · Mothership 1e · Foundry VTT v13</b><br><sub>3–6 players · two sessions of about 3 hours</sub></p>
 
 ### The adventure
 
-The crew of the *Widow* takes a lab contract on station **LIMEN-9**: repeat four tests on **Vesperine**, a self-repairing material, and come back with a sealed 200 g sample. Step by step the results lead from an extraordinary material to the organism that secretes it, to human copies that don’t know they are copies, and to a corporation that knew all along.
+The crew of the *Widow* takes a lab contract on station **LIMEN-9**: repeat four tests on **Vesperine**, a self-repairing material, and come back with a sealed 200 g sample. Step by step the results lead from an extraordinary material to the organism that secretes it, to a sick executive in bed 3, and to a woman hiding in the kitchen who celebrated her birthday two days after she died.
 
 - **Paranoia with rules, not whims.** The **Absence Log** decides who can be a copy: exposure (Imprint 0–3), time, witnesses and a blind draw. A replacement needs four conditions at once and always leaves physical evidence.
 - **Real science.** Four hypotheses, four HERMES tests, four levels of evidence and three clocks that move only for stated causes. Every key conclusion has three ways in.
-- **No forced ending.** Four legitimate escape routes and four open endings; none depends on the Warden allowing it.
+- **A choice with no right answer.** The game ends in a kitchen, with a cake and a signature: hand her over, take her with you, kill the nest, report it, or leave with nothing. Every exit has its price, stated before anyone chooses and by whoever collects it.
+- **One character at the center of each session.** Every pregen comes with a sheet in prose and something only they pay for: the first session squeezes the bodyguard; the second, the exobiologist and the captain.
 
 ### What’s in the module
 
 | | |
 |---|---|
-| 📖 **Warden’s Dossier** | The whole book as journals: 14 chapters, 17 keyed rooms, the eight survivors, the graphic blocks of the PDF (timeline, tests, clocks, exits), the **Warden’s Screen** checked against the Player’s Survival Guide 1.2 and an editable **Absence Log**. |
+| 📖 **Warden’s Dossier** | The whole book as journals: 14 chapters, 17 keyed rooms, the ten people on the station, the graphic blocks of the PDF (timeline, tests, clocks, exits), the **Warden’s Screen** checked against the Player’s Survival Guide 1.2 and an editable **Absence Log**. |
 | 🗺️ **Deck plans** | Two decks built from overhead renders of every room, with **walls, doors and sealed cargo doors**, room notes linked to their journal page, and stairs and hatches that **teleport tokens between decks**. Labeled crew and Warden versions as journal images. |
 | 🎬 **Image scenes** | **One 16:9 scene per room** (all 17, plus the cover and the *Vesperine*), empty of people so the **full-body figures** of PCs and survivors stand to scale on the floor. Each with read-aloud text, music, effects, cast and handouts in **MR- Dirección**, and reachable from the deck plan: click a room → “View the scene” or “Show to everyone”. |
 | 🧬 **Absence Log tool** | Track each person’s Imprint, mark copies and run the **impartial replacement draw** (one slip at Imprint 2, two at Imprint 3, three-copy limit), whispered to the Warden. |
-| 🧑‍🚀 **Actors** | 6 pregenerated characters with stats, skills, gear, trauma response and their confidential bond and secret; **8 survivors with full character sheets** (class, saves, skills, weapons and armor, trauma, how they talk, what they know, how they act as a copy, and their patch) and 2 threats. All with portraits, round tokens and full-body figures. |
-| 📄 **10 handouts** | NOXUM documents as images plus their text. |
-| 🎲 **Tables & macros** | Event Pulses, Incidents, First Latent Copy; macros for the draw and the Log. |
+| 🧑‍🚀 **Actors** | 6 pregenerated characters with stats, skills, gear, trauma response and their confidential bond and secret; **10 station residents with full character sheets** (class, saves, skills, weapons and armor, trauma, how they talk, what they know, how they act as a copy, and their patch) and 2 threats. All with portraits, round tokens and full-body figures. |
+| 📄 **13 handouts** | NOXUM documents as images plus their text. |
+| 🎲 **Tables & macros** | Event Pulses, Incidents, Second Latent Copy; macros for the draw and the Log. |
 | 🎧 **Soundtrack** | 20 tracks (one for each location, including the music-box “Happy Birthday”) and 15 original effects (house synthesis, same license), with motifs for tension, horror, escape, exploration and epilogue. |
 
 <p align="center">
@@ -143,8 +145,8 @@ The crew of the *Widow* takes a lab contract on station **LIMEN-9**: repeat four
 
 | | |
 |---|---|
-| Warden’s Dossier (A4, 26 pp.) | [EIDOLON-EN-Wardens-Dossier.pdf](https://github.com/ManuRomera/mr-eidolon/releases/latest/download/EIDOLON-EN-Wardens-Dossier.pdf) |
-| Pregens (front and back) + 10 handouts | [EIDOLON-EN-Characters-and-Handouts.pdf](https://github.com/ManuRomera/mr-eidolon/releases/latest/download/EIDOLON-EN-Characters-and-Handouts.pdf) |
+| Warden’s Dossier (A4, 32 pp.) | [EIDOLON-EN-Wardens-Dossier.pdf](https://github.com/ManuRomera/mr-eidolon/releases/latest/download/EIDOLON-EN-Wardens-Dossier.pdf) |
+| Pregens (front and back) + 13 handouts | [EIDOLON-EN-Characters-and-Handouts.pdf](https://github.com/ManuRomera/mr-eidolon/releases/latest/download/EIDOLON-EN-Characters-and-Handouts.pdf) |
 | A3 deck plans (crew + Warden) | [EIDOLON-EN-A3-Deck-Plans.pdf](https://github.com/ManuRomera/mr-eidolon/releases/latest/download/EIDOLON-EN-A3-Deck-Plans.pdf) |
 
 ### Requirements

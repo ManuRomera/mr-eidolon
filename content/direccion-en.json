@@ -2,7 +2,7 @@
  "schema": 1,
  "id": "mr-eidolon",
  "title": "MR- EIDOLON: No One Remembers Dying",
- "version": "1.2.0",
+ "version": "2.0.0",
  "author": "Manu Romera",
  "license": "CC BY-NC-SA 4.0",
  "settings": {
@@ -123,7 +123,7 @@
    "milestones": [
     {
      "id": "nivel1",
-     "label": "1 · Property"
+     "label": "1 · Properties"
     },
     {
      "id": "nivel2",
@@ -486,7 +486,7 @@
     ]
    },
    "order": 13,
-   "name": "02 · Quarantine Vestibule",
+   "name": "02 · Quarantine",
    "reading": {
     "uuid": "JournalEntry.nuWbzvuUDKoTqacE.JournalEntryPage.JDduu9GqRp1BUzBr"
    },
@@ -644,7 +644,7 @@
     ]
    },
    "order": 15,
-   "name": "04 · Mess Hall",
+   "name": "04 · Mess Hall and Kitchen",
    "reading": {
     "uuid": "JournalEntry.51Py2tG39A9KgVV0.JournalEntryPage.xEH4HQ8YXJesUZzM"
    },
@@ -688,6 +688,16 @@
        "mr-eidolon",
        "slug",
        "rafi"
+      ]
+     },
+     "label": ""
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-eidolon",
+       "slug",
+       "lia"
       ]
      },
      "label": ""
@@ -767,6 +777,16 @@
        "mr-eidolon",
        "slug",
        "mara"
+      ]
+     },
+     "label": ""
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-eidolon",
+       "slug",
+       "moll"
       ]
      },
      "label": ""
@@ -1018,7 +1038,7 @@
        "doc-02"
       ]
      },
-     "label": "02 · CV-11 Manifest"
+     "label": "02 · Manifest CV-11"
     }
    ],
    "notes": "",
