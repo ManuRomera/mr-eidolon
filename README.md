@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ManuRomera"><img alt="Manu Romera · Digital RPG Design" src="https://raw.githubusercontent.com/ManuRomera/ManuRomera/main/badges/mr-firma.svg" height="28"></a>
   <a href="https://github.com/ManuRomera/mr-eidolon/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/ManuRomera/mr-eidolon?style=for-the-badge&color=b8382a&label=release"></a>
-  <img alt="Foundry VTT v13" src="https://img.shields.io/badge/Foundry%20VTT-v13-57d8c8?style=for-the-badge">
+  <img alt="Foundry VTT v13" src="https://img.shields.io/badge/Foundry%20VTT-v13%20%7C%20v14-57d8c8?style=for-the-badge">
   <a href="https://github.com/ManuRomera/mr-eidolon/releases"><img alt="Descargas · Downloads" src="https://raw.githubusercontent.com/ManuRomera/ManuRomera/main/badges/descargas/mr-eidolon.svg"></a>
   <img alt="Mothership 1e" src="https://img.shields.io/badge/Mothership-1e-13202a?style=for-the-badge">
   <img alt="Castellano · English" src="https://img.shields.io/badge/idioma%20%C2%B7%20language-ES%20%C2%B7%20EN-0d6670?style=for-the-badge">
@@ -33,7 +33,7 @@
   <a href="#requisitos"><b>🧩 Requisitos</b></a> &nbsp;·&nbsp; <a href="#instalar"><b>⚡ Instalar</b></a>
 </p>
 
-<p align="center"><b>Horror científico · investigación · paranoia · Mothership 1e · Foundry VTT v13</b><br><sub>3–6 jugadores · dos sesiones de unas 3 horas</sub></p>
+<p align="center"><b>Horror científico · investigación · paranoia · Mothership 1e · Foundry VTT v13 y v14</b><br><sub>3–6 jugadores · dos sesiones de unas 3 horas</sub></p>
 
 ### La aventura
 
@@ -76,7 +76,7 @@ La tripulación de la *Viuda* acepta un contrato de laboratorio en la estación 
 
 | | Qué es | ¿Obligatorio? | Enlace | Manifiesto |
 |---|---|---|---|---|
-| 🧑‍🚀 **Foundry VTT v13** | El programa | **Sí** | [foundryvtt.com](https://foundryvtt.com) | — |
+| 🧑‍🚀 **Foundry VTT v13 o v14** | El programa | **Sí** | [foundryvtt.com](https://foundryvtt.com) | — |
 | 🪐 **Mothership** (`mosh`) | El sistema de juego | **Sí** | [Futil/foundry-mothership](https://github.com/Futil/foundry-mothership) | `https://raw.githubusercontent.com/Futil/foundry-mothership/0.6.1/system.json` |
 | 🎬 **MR- Dirección** | La barra del Guardián (escenas, música, efectos, relojes) | **Sí** | [ManuRomera/mr-direccion](https://github.com/ManuRomera/mr-direccion) | `https://github.com/ManuRomera/mr-direccion/releases/latest/download/module.json` |
 | 🇪🇸 **MR- Mothership en español** | El sistema en castellano y la tabla de parches ilustrada | Recomendado si juegas en castellano | [ManuRomera/mr-mothership-es](https://github.com/ManuRomera/mr-mothership-es) | `https://github.com/ManuRomera/mr-mothership-es/releases/latest/download/module.json` |
@@ -86,7 +86,7 @@ La tripulación de la *Viuda* acepta un contrato de laboratorio en la estación 
 
 ### Instalar
 
-1. **Sistema:** en Foundry v13, *Sistemas de juego → Instalar sistema*, pega `https://raw.githubusercontent.com/Futil/foundry-mothership/0.6.1/system.json` (o busca «Mothership»).
+1. **Sistema:** en Foundry, *Sistemas de juego → Instalar sistema*, pega `https://raw.githubusercontent.com/Futil/foundry-mothership/0.6.1/system.json` (o busca «Mothership»).
 2. **Módulos:** *Módulos de complemento → Instalar módulo*, pega el manifiesto de EIDOLON:
    `https://github.com/ManuRomera/mr-eidolon/releases/latest/download/module.json`
    Foundry te pedirá instalar también **MR- Dirección**; acepta. Si no te lo pide, instálala con `https://github.com/ManuRomera/mr-direccion/releases/latest/download/module.json`.
@@ -110,7 +110,7 @@ La tripulación de la *Viuda* acepta un contrato de laboratorio en la estación 
   <a href="#requirements"><b>🧩 Requirements</b></a> &nbsp;·&nbsp; <a href="#install"><b>⚡ Install</b></a>
 </p>
 
-<p align="center"><b>Science horror · investigation · paranoia · Mothership 1e · Foundry VTT v13</b><br><sub>3–6 players · two sessions of about 3 hours</sub></p>
+<p align="center"><b>Science horror · investigation · paranoia · Mothership 1e · Foundry VTT v13 and v14</b><br><sub>3–6 players · two sessions of about 3 hours</sub></p>
 
 ### The adventure
 
@@ -153,7 +153,7 @@ The crew of the *Widow* takes a lab contract on station **LIMEN-9**: repeat four
 
 | | What it is | Required? | Link | Manifest |
 |---|---|---|---|---|
-| 🧑‍🚀 **Foundry VTT v13** | The app | **Yes** | [foundryvtt.com](https://foundryvtt.com) | — |
+| 🧑‍🚀 **Foundry VTT v13 or v14** | The app | **Yes** | [foundryvtt.com](https://foundryvtt.com) | — |
 | 🪐 **Mothership** (`mosh`) | The game system | **Yes** | [Futil/foundry-mothership](https://github.com/Futil/foundry-mothership) | `https://raw.githubusercontent.com/Futil/foundry-mothership/0.6.1/system.json` |
 | 🎬 **MR- Dirección** | The Warden’s bar (scenes, music, effects, clocks) | **Yes** | [ManuRomera/mr-direccion](https://github.com/ManuRomera/mr-direccion) | `https://github.com/ManuRomera/mr-direccion/releases/latest/download/module.json` |
 | 🇪🇸 **MR- Mothership en español** | Spanish translation of the system, with the illustrated patch table | Only to play in Spanish | [ManuRomera/mr-mothership-es](https://github.com/ManuRomera/mr-mothership-es) | `https://github.com/ManuRomera/mr-mothership-es/releases/latest/download/module.json` |
@@ -163,7 +163,7 @@ The crew of the *Widow* takes a lab contract on station **LIMEN-9**: repeat four
 
 ### Install
 
-1. **System:** in Foundry v13, *Game Systems → Install System*, paste `https://raw.githubusercontent.com/Futil/foundry-mothership/0.6.1/system.json` (or search for “Mothership”).
+1. **System:** in Foundry, *Game Systems → Install System*, paste `https://raw.githubusercontent.com/Futil/foundry-mothership/0.6.1/system.json` (or search for “Mothership”).
 2. **Modules:** *Add-on Modules → Install Module*, paste the EIDOLON manifest:
    `https://github.com/ManuRomera/mr-eidolon/releases/latest/download/module.json`
    Foundry will ask to install **MR- Dirección** too; accept. If it doesn’t, install it from `https://github.com/ManuRomera/mr-direccion/releases/latest/download/module.json`.

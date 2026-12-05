@@ -1,5 +1,9 @@
 # Cambios · Changelog
 
+## 2.1.1 (2026-12-05)
+- **Verificado en Foundry v14.** Manu lo ha comprobado en v14, y el manifiesto lo declara (`verified: 14`), así que Foundry ya no lo marca como no verificado.
+- **Verified on Foundry v14.** Manu checked it on v14 and the manifest says so (`verified: 14`), so Foundry no longer flags it as unverified.
+
 ## 2.1.0 (2026-12-05)
 
 **Castellano**
