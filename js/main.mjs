@@ -1,11 +1,13 @@
 // MR- EIDOLON · Importa la aventura en el idioma del mundo, registra su paquete en MR- Dirección
 // y lleva el Registro de Ausencias (Huella de cada persona y sorteo imparcial de sustitución, cap. 03).
+import { registrarPrimerPlano } from "./primer-plano.mjs";
 const MOD = "mr-eidolon";
 const { DialogV2 } = foundry.applications.api;
 const t = (k, d) => game.i18n.format(`MREIDOLON.${k}`, d ?? {});
 const esc = s => foundry.utils.escapeHTML(String(s ?? ""));
 
 Hooks.once("init", () => {
+  registrarPrimerPlano();
   game.settings.register(MOD, "idioma", {
     name: "MREIDOLON.Setting.Lang", hint: "MREIDOLON.Setting.LangHint", scope: "world", config: true, type: String, default: "auto",
     choices: { auto: "MREIDOLON.Setting.Auto", es: "Español", en: "English" }

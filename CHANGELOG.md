@@ -1,5 +1,17 @@
 # Cambios · Changelog
 
+## 2.1.0 (2026-12-05)
+
+**Castellano**
+- **Banda sonora nueva, con licencia y créditos.** Fuera la síntesis heredada de *Nádir*: 20 obras completas de **Sergey Cheremisinov** (CC BY y CC BY-NC, Free Music Archive), una por ubicación, de 2,5 a 10 minutos, con el final enlazado al principio sin hueco. Los 15 efectos son ahora grabaciones de **Freesound** (CC BY y CC0), y hay uno nuevo: el «Cumpleaños feliz» de una caja de música, en el muelle y en el comedor. Autores, obras y licencias en NOTICE.md y en la descripción de cada pista dentro de Foundry.
+- **Primeros planos con profundidad.** En 10 escenas, las mesas, camas, catres, consolas, bancos, el carro de la enfermería y la lanzadera están recortados a su silueta y puestos como baldosa transparente. Cada ficha se ordena por la altura de sus pies: si está detrás de la mesa, la mesa la tapa; si está delante, queda por encima. Se actualiza sola al moverla.
+- **Escenas nuevas.** Las 17 salas se han vuelto a generar a partir de la aventura 2.0: la tarta cortada en ocho, las fotos de la fiesta y la cocina cerrada en el comedor; la cama húmeda en los dormitorios; las tres camas tras la cortina; la escalera sellada a la cubierta B; la silla de pruebas del laboratorio; las tres cápsulas de la morgue; el archivo a oscuras; el regulador puenteado; el mono vacío de 15-B; la *Barquero* sin válvula de carga.
+
+**English**
+- **New soundtrack, licensed and credited.** The synthesis inherited from *Nádir* is gone: 20 complete works by **Sergey Cheremisinov** (CC BY and CC BY-NC, Free Music Archive), one per location, 2.5 to 10 minutes long, their ends joined to their starts with no gap. The 15 effects are now **Freesound** recordings (CC BY and CC0), plus a new one: a music-box “Happy Birthday” for the docking bay and the mess hall. Authors, works and licenses are in NOTICE.md and in each track’s description inside Foundry.
+- **Foreground depth.** In 10 scenes the tables, beds, bunks, consoles, benches, the medbay cart and the shuttle are cut out along their outline as transparent tiles. Each token is sorted by the height of its feet: behind the table, the table covers it; in front, it stands over it. It updates by itself as the token moves.
+- **New scenes.** All 17 rooms were generated again from the 2.0 adventure: the cake cut in eight, the party photos and the locked galley in the mess hall; the damp bunk; the three beds behind the curtain; the sealed stairwell to deck B; the lab’s test chair; the morgue’s three capsules; the archive in the dark; the hot-wired regulator; the empty coverall in 15-B; the *Ferryman* without its charging valve.
+
 ## 2.0.0 (2026-12-05)
 
 La aventura, rehecha desde el diseño con la skill de diseño de aventuras MR. Mismo escenario, misma estación y mismas reglas; otra historia. · The adventure, rebuilt from the design up. Same setting, same station and same rules; a different story.

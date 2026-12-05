@@ -17,7 +17,6 @@ ROOT = Path(__file__).resolve().parent.parent
 MODID = "mr-eidolon"
 MOD = f"modules/{MODID}"
 TRAB = Path(os.environ.get("EIDOLON_TRABAJO", "/Volumes/Datos_Dock/FoundryVTT/Trabajo EIDOLON"))
-NADIR_AUDIO = Path(os.environ.get("NADIR_AUDIO", ROOT.parent / "mr-nadir" / "assets" / "audio"))
 A = ROOT / "assets"
 LANGS = ("es", "en")
 sys.path.insert(0, str(TRAB / "tools"))
@@ -103,17 +102,17 @@ L = {
  },
 }
 
-# Audio original de la casa (sintetizado para MR- Nádir, misma licencia): clave → (archivo Nádir, nombre es, nombre en[, icono])
+# Audio de tools/banda.py (Cheremisinov + Freesound, ver NOTICE.md): clave → (sin uso, nombre es, nombre en[, icono])
 MUSICA = {"estacion": ("exploracion", "Estación LIMEN-9", "LIMEN-9 Station"), "turno": ("turno", "Turno de noche", "Night Shift"),
           "control": ("control", "Control central", "Central Control"), "conductos": ("galerias", "Conductos", "Ducts"),
           "nido": ("cria", "Nido Cero", "Nest Zero"), "tension": ("refugio", "Tensión", "Tension"), "reactor": ("bomba", "Reactor", "Reactor"),
           "huida": ("contrarreloj", "Cuenta atrás", "Countdown"), "eva": ("superficie", "Paseo EVA", "EVA Walk"), "final": ("final", "Lo que queda", "What Remains"),
           # propias de EIDOLON (tools/audio.py): None = no se copian de Nádir
-          "cumpleanos": (None, "Cumpleaños en el intercomunicador", "Birthday on the Intercom"), "dormitorios": (None, "Literas vacías", "Empty Bunks"),
+          "cumpleanos": (None, "Vals de la fiesta", "Party Waltz"), "dormitorios": (None, "Literas vacías", "Empty Bunks"),
           "enfermeria": (None, "Enfermería", "Medbay"), "senal": (None, "La señal", "The Signal"), "carga": (None, "Bodega", "Cargo Hold"),
           "laboratorio": (None, "Serie HERMES", "HERMES Series"), "reciclaje": (None, "Reciclaje hídrico", "Water Reclamation"),
           "morgue": (None, "Cápsula 12-C", "Capsule 12-C"), "archivo": (None, "Protocolo ORFEO", "ORPHEUS Protocol"), "hangar": (None, "Barquero", "Ferryman")}
-SFX = {"zumbido": ("hum", "Zumbido eléctrico", "Electrical hum", "bolt"), "ventilacion": ("ventilador", "Ventilación", "Ventilation", "fan"),
+SFX = {"caja": ("caja", "Cumpleaños en la caja de música", "Music-box Birthday", "cake-candles"), "zumbido": ("hum", "Zumbido eléctrico", "Electrical hum", "bolt"), "ventilacion": ("ventilador", "Ventilación", "Ventilation", "fan"),
        "goteo": ("goteo", "Goteo", "Dripping", "droplet"), "raspado": ("raspado", "Raspado en el metal", "Scraping metal", "hand-back-fist"),
        "latido": ("cria-latido", "Pulso del Nido", "Nest pulse", "heart-pulse"), "alarma": ("alarma-lenta", "Alarma", "Alarm", "triangle-exclamation"),
        "presion": ("alarma-presion", "Alarma de presión", "Pressure alarm", "gauge-high"), "compuerta": ("compuerta", "Compuerta", "Hatch", "door-open"),
@@ -129,10 +128,10 @@ MOTIVOS = [("tension", "tension", "Tensión", "Tension", "eye"), ("horror", "nid
 # clave → (imagen de reserva, página de lectura, música, efectos de escena, reparto, ambiente)
 IMAGENES = {"portada": ("i_portada", "lectura:0", "estacion", ["radio"], [], "dim"),
             "vesperina": ("i_vesperina", "cap:01", "tension", ["zumbido"], [], "light"),
-            "s01": (None, "sala:01", "cumpleanos", ["radio", "casco"], [], "dim"),
+            "s01": (None, "sala:01", "cumpleanos", ["caja", "radio", "casco"], [], "dim"),
             "s02": ("i_cuarentena", "lectura:1", "turno", ["ventilacion", "respiraciones"], ["dalia"], "light"),
             "s03": (None, "sala:03", "dormitorios", ["ventilacion", "goteo"], [], "dim"),
-            "s04": (None, "sala:04", "cumpleanos", ["zumbido", "radio"], ["rafi", "lia"], "dim"),
+            "s04": (None, "sala:04", "cumpleanos", ["caja", "zumbido", "radio"], ["rafi", "lia"], "dim"),
             "s05": (None, "sala:05", "enfermeria", ["zumbido", "respiraciones"], ["mara", "moll"], "light"),
             "s06": (None, "sala:06", "control", ["terminal", "ventilacion"], [], "dim"),
             "s07": (None, "sala:07", "senal", ["radio", "terminal"], ["noemi"], "dim"),
@@ -148,24 +147,25 @@ IMAGENES = {"portada": ("i_portada", "lectura:0", "estacion", ["radio"], [], "di
             "s17": (None, "sala:17", "eva", ["casco", "radio"], [], "dark")}
 # Horizonte (eye) y puntos de apoyo del suelo por escena, ajustados a ojo sobre cada fondo 16:9 (MR- Dirección)
 STAGE = {
-    "s01": {"eye": 0.33, "anchors": [[0.3, 0.86], [0.5, 0.92], [0.7, 0.86]]},
-    "s02": {"eye": 0.47, "anchors": [[0.2, 0.93], [0.36, 0.83], [0.47, 0.95]]},
-    "s03": {"eye": 0.3, "anchors": [[0.25, 0.9], [0.5, 0.94], [0.75, 0.9]]},
-    "s04": {"eye": 0.33, "anchors": [[0.3, 0.88], [0.5, 0.93], [0.7, 0.88]]},
-    "s05": {"eye": 0.38, "anchors": [[0.3, 0.86], [0.5, 0.92], [0.7, 0.86]]},
-    "s06": {"eye": 0.35, "anchors": [[0.3, 0.86], [0.5, 0.92], [0.7, 0.86]]},
-    "s07": {"eye": 0.38, "anchors": [[0.3, 0.86], [0.5, 0.92], [0.65, 0.86]]},
-    "s08": {"eye": 0.4, "anchors": [[0.3, 0.86], [0.5, 0.92], [0.7, 0.86]]},
-    "s09": {"eye": 0.45, "anchors": [[0.3, 0.86], [0.5, 0.92], [0.7, 0.86]]},
-    "s10": {"eye": 0.42, "anchors": [[0.3, 0.86], [0.5, 0.92], [0.7, 0.86]]},
-    "s11": {"eye": 0.55, "anchors": [[0.3, 0.95], [0.5, 0.97], [0.7, 0.95]]},
-    "s12": {"eye": 0.4, "anchors": [[0.3, 0.86], [0.5, 0.92], [0.7, 0.86]]},
-    "s13": {"eye": 0.45, "anchors": [[0.3, 0.86], [0.5, 0.92], [0.7, 0.86]]},
-    "s14": {"eye": 0.45, "anchors": [[0.3, 0.86], [0.5, 0.92], [0.7, 0.86]]},
-    "s15": {"eye": 0.38, "anchors": [[0.3, 0.86], [0.45, 0.92], [0.6, 0.86]]},
-    "s16": {"eye": 0.45, "anchors": [[0.2, 0.86], [0.4, 0.92], [0.6, 0.88]]},
-    "s17": {"eye": 0.55, "anchors": [[0.3, 0.88], [0.5, 0.93], [0.7, 0.88]]},
+    "s01": {"eye": 0.43, "anchors": [[0.3, 0.86], [0.5, 0.92], [0.7, 0.86]]},
+    "s02": {"eye": 0.47, "anchors": [[0.25, 0.9], [0.4, 0.84], [0.55, 0.94]]},
+    "s03": {"eye": 0.33, "anchors": [[0.3, 0.9], [0.5, 0.94], [0.7, 0.9]]},
+    "s04": {"eye": 0.38, "anchors": [[0.25, 0.92], [0.5, 0.95], [0.75, 0.92]]},
+    "s05": {"eye": 0.44, "anchors": [[0.4, 0.86], [0.55, 0.92], [0.7, 0.86]]},
+    "s06": {"eye": 0.42, "anchors": [[0.2, 0.86], [0.4, 0.92], [0.85, 0.88]]},
+    "s07": {"eye": 0.44, "anchors": [[0.15, 0.86], [0.3, 0.92], [0.45, 0.86]]},
+    "s08": {"eye": 0.45, "anchors": [[0.25, 0.9], [0.5, 0.92], [0.8, 0.88]]},
+    "s09": {"eye": 0.5, "anchors": [[0.3, 0.86], [0.5, 0.92], [0.7, 0.86]]},
+    "s10": {"eye": 0.42, "anchors": [[0.35, 0.86], [0.5, 0.92], [0.62, 0.86]]},
+    "s11": {"eye": 0.5, "anchors": [[0.3, 0.93], [0.5, 0.96], [0.7, 0.93]]},
+    "s12": {"eye": 0.45, "anchors": [[0.2, 0.9], [0.5, 0.94], [0.8, 0.9]]},
+    "s13": {"eye": 0.5, "anchors": [[0.3, 0.86], [0.5, 0.92], [0.7, 0.86]]},
+    "s14": {"eye": 0.5, "anchors": [[0.3, 0.9], [0.5, 0.94], [0.7, 0.9]]},
+    "s15": {"eye": 0.35, "anchors": [[0.38, 0.86], [0.5, 0.93], [0.62, 0.86]]},
+    "s16": {"eye": 0.5, "anchors": [[0.15, 0.88], [0.55, 0.92], [0.75, 0.88]]},
+    "s17": {"eye": 0.5, "anchors": [[0.3, 0.9], [0.5, 0.94], [0.7, 0.9]]},
 }
+PRIMER_PLANO = json.loads((ROOT / "content" / "primer-plano.json").read_text()) if (ROOT / "content" / "primer-plano.json").exists() else {}
 STAGE_DEF = {"eye": 0.45, "anchors": [[0.3, 0.86], [0.5, 0.9], [0.7, 0.86]]}
 SALAS_DECK = {k: d for d, C in mapas.CUBIERTAS.items() for k in list(C["salas"]) + ([C["exterior"][0]] if C["exterior"] else [])}
 MAPA_MUSICA = {"A": ("estacion", ["ventilacion", "zumbido"]), "B": ("conductos", ["zumbido", "goteo"])}
@@ -223,13 +223,8 @@ def recursos():
     for d, caja in CAJA_ESCENA.items():
         webp(TRAB / "img" / "mapas" / f"{d}.jpg", A / "maps" / f"{d}.webp", None, 86, caja, firma=True)
         webp(TRAB / "img" / "mapas" / f"{d}.jpg", A / "thumbs" / f"deck-{d}.webp", 400, 78, caja)
-    for clave, (src, *_r) in list(MUSICA.items()) + list(SFX.items()):
-        if src is None:
-            continue
-        carpeta = "musica" if clave in MUSICA else "sfx"
-        dst = A / "audio" / carpeta / f"{clave}.ogg"
-        dst.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy(NADIR_AUDIO / carpeta / f"{src}.ogg", dst)
+    for clave in list(MUSICA) + list(SFX):   # el audio lo monta tools/banda.py (grabaciones con licencia, ver NOTICE.md)
+        assert (A / "audio" / ("musica" if clave in MUSICA else "sfx") / f"{clave}.ogg").exists(), f"falta audio {clave}: python3 tools/banda.py"
 
 
 def token_redondo(src, dst, color, arriba=0.06, aro=False):
@@ -657,8 +652,22 @@ class Aventura:
         """Brillo animado de la marca MR, justo encima del monograma fijo que ya lleva el fondo (esquina inferior derecha)."""
         x, y, w, h = marca.caja_animada(ancho, alto)
         return {"_id": self.id(f"tile:firma:{k}"), "texture": {"src": f"{MOD}/assets/brand/mr-marca.webm", "scaleX": 1, "scaleY": 1, "tint": "#ffffff", "fit": "fill"},
-                "x": x, "y": y, "width": w, "height": h, "elevation": 0, "sort": 0, "rotation": 0, "alpha": 1, "hidden": False, "locked": True,
+                "x": x, "y": y, "width": w, "height": h, "elevation": 1000, "sort": 0, "rotation": 0, "alpha": 1, "hidden": False, "locked": True,
                 "restrictions": {"light": False, "weather": False}, "occlusion": {"mode": 0, "alpha": 0}, "video": {"loop": True, "autoplay": True, "volume": 0}, "flags": {}}
+
+    def primeros_planos(self, k, ancho, alto):
+        """Objetos de primer plano (tools/primer_plano.py): una baldosa por objeto, recortada a su silueta, con elevación = altura de su
+        base ×100. js/primer-plano.mjs da a cada ficha la elevación de sus pies, así que quien está detrás del objeto queda tapado y quien
+        está delante, encima. La marca animada va por encima de todo."""
+        out = []
+        for n, o in enumerate(PRIMER_PLANO.get(k, [])):
+            out.append({"_id": self.id(f"tile:primer:{k}:{n}"), "texture": {"src": o["src"], "scaleX": 1, "scaleY": 1, "tint": "#ffffff", "fit": "fill",
+                                                                         "anchorX": 0.5, "anchorY": 0.5, "alphaThreshold": 0.75},
+                        "x": round(o["x"] * ancho), "y": round(o["y"] * alto), "width": round(o["w"] * ancho), "height": round(o["h"] * alto),
+                        "elevation": round(o["base"] * 100, 2), "sort": 0, "rotation": 0, "alpha": 1, "hidden": False, "locked": True,
+                        "restrictions": {"light": False, "weather": False}, "occlusion": {"mode": 0, "alpha": 0},
+                        "video": {"loop": False, "autoplay": False, "volume": 0}, "flags": {MODID: {"primerPlano": o["base"]}}})
+        return out
 
     def nombre_escena(self, k):
         if k in ("portada", "vesperina"):
@@ -674,16 +683,25 @@ class Aventura:
                 "background": {"src": f"{MOD}/assets/scenes/{k}.webp"}, "thumb": f"{MOD}/assets/thumbs/{k}.webp", "width": 1920, "height": 1080, "padding": 0,
                 "initial": None, "backgroundColor": "#000000", "grid": {"type": 0, "size": 100, "alpha": 0}, "tokenVision": False, "fog": {"exploration": False},
                 "environment": {"darknessLevel": 0, "globalLight": {"enabled": True}}, "walls": [], "notes": [], "tokens": [], "lights": [], "sounds": [],
-                "tiles": [self.firma(k, 1920, 1080)], "drawings": [], "templates": [], "regions": [], "folder": fol, "sort": n * 10, "ownership": {"default": 0},
+                "tiles": [self.firma(k, 1920, 1080)] + self.primeros_planos(k, 1920, 1080), "drawings": [], "templates": [], "regions": [], "folder": fol, "sort": n * 10, "ownership": {"default": 0},
                 "flags": {MODID: {"slug": k, "imagen": True}}})
 
     # ---------------- sonido, tablas y macros
     def sonido(self):
         fol = self.folder("Playlist", "audio", 100)
 
+        fuentes = Path("/Volumes/Datos_Dock/FoundryVTT/Trabajo EIDOLON/audio-fuentes")
+        credito = {}   # atribución visible en Foundry (licencias CC BY / BY-NC): autor, obra y licencia de cada pista
+        for l in (fuentes / "cheremisinov" / "lista.tsv").read_text().splitlines():
+            k, t, alb, lic, pag, _ = l.split("\t")
+            credito[("musica", k)] = f"«{t}» ({alb}), Sergey Cheremisinov · CC {lic.rstrip('/').split('/licenses/')[-1].upper().replace('/', ' ')} · {pag}"
+        for l in (fuentes / "freesound" / "lista.tsv").read_text().splitlines():
+            k, sid, au, tit, pag, lic = l.split("\t")
+            credito[("sfx", k)] = f"{tit.removeprefix('Freesound - ').rsplit(' by ', 1)[0]}, {au} (Freesound) · {'CC0' if 'zero' in lic else 'CC ' + lic.rstrip('/').split('/licenses/')[-1].upper().replace('/', ' ')} · {pag}"
+
         def snd(clave, carpeta, nombre, vol, rep):
             return {"_id": self.id(f"snd:{clave}"), "name": nombre, "path": f"{MOD}/assets/audio/{carpeta}/{clave}.ogg", "repeat": rep, "volume": vol,
-                    "playing": False, "pausedTime": None, "fade": None, "sort": 0, "description": "", "channel": "music" if carpeta == "musica" else "environment",
+                    "playing": False, "pausedTime": None, "fade": None, "sort": 0, "description": credito[(carpeta, clave)], "channel": "music" if carpeta == "musica" else "environment",
                     "flags": {MODID: {"slug": clave}}}
         for k, (nom, carpeta, lista, vol, rep) in enumerate((("musica", "musica", MUSICA, 0.5, True), ("efectos", "sfx", SFX, 0.7, False))):
             self.playlists.append({"_id": self.id(f"pl:{carpeta}"), "name": self.T[nom], "mode": -1, "playing": False, "fade": None, "sorting": "m",
