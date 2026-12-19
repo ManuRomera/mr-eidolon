@@ -1,5 +1,21 @@
 # Cambios · Changelog
 
+## 2.2.0 (2026-12-19)
+
+**Castellano**
+- **Regla de la matriz de tejido (condición 4):** se concreta en el cap. 03, la Pantalla del Guardián y el PDF cómo se estabiliza la matriz (4 min continuos en zona húmeda 09, 11 o 12 tras el contacto; salir antes, secar o esterilizar la detiene).
+- **Sintéticos inmunes (`VERA-04`, `YARA-7`):** aclarado en el cap. 03 y la Pantalla que los androides no tienen tejido biológico, nunca acumulan Huella y no pueden copiarse. El Registro de Ausencias incorpora a **Lía Salcedo** y **Ciria Moll**, marca a los androides como `N/A · androide` y deja 2 filas en blanco.
+- **Batería `HERMES`, apertura y recorte de ritmo:** señalada la tensión deliberada 40/44 min en ensayos A–D, añadida la explicación de la cuarentena automática en la apertura y una guía de recorte de ~1/3 para sesiones ajustadas sin perder la firma final.
+- **Presión dramática y perfiles humanos:** consecuencias explícitas ante el rechazo al test, disparadores de resonancia sin combate, perfil humano base para el PDF (civil/especialista y seguridad) y pie de *Fig. 04* alineado con la ilustración.
+- **Maquetación de la Pantalla del Guardián:** corregidos los solapes y saltos de línea en cabeceras (`Sustitución` / `las 4 a la vez`, `pp. 28–29`).
+
+**English**
+- **Tissue matrix rule (condition 4):** ch. 03, the Warden’s Screen, and the PDF now state exactly how a tissue matrix stabilizes (4 continuous min inside wet zone 09, 11, or 12 after contact; leaving early, drying, or sterilization halts it).
+- **Immune synthetics (`VERA-04`, `YARA-7`):** ch. 03 and the Screen state androids have no biological tissue, never gain Imprint, and cannot be copied. The Absence Log adds **Lía Salcedo** and **Ciria Moll**, marks androids as `N/A · android`, and keeps 2 blank rows.
+- **`HERMES` battery, opening, and pacing cut:** flags the intentional 40/44 min trade-off across tests A–D, clarifies why automatic quarantine triggers before warning, and adds a ~1/3 emergency cut guide preserving the final signature.
+- **Dramatic friction and human baseline:** adds concrete refusal consequences, non-combat resonance triggers, a baseline human NPC stat line in the PDF (civilian/specialist & security), and aligns *Fig. 04*’s caption with the artwork.
+- **Warden’s Screen layout:** fixes header spacing and line breaks (`Replacement` / `all 4 at once`, `pp. 28–29`).
+
 ## 2.1.1 (2026-12-05)
 - **Verificado en Foundry v14.** Manu lo ha comprobado en v14, y el manifiesto lo declara (`verified: 14`), así que Foundry ya no lo marca como no verificado.
 - **Verified on Foundry v14.** Manu checked it on v14 and the manifest says so (`verified: 14`), so Foundry no longer flags it as unverified.
